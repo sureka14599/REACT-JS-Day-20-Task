@@ -1,0 +1,53 @@
+.task3 {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.task3-open-btn,
+.task3-close-btn {
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.8rem;
+  background: var(--primary-color);
+  color: #111827;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.task3-open-btn:hover,
+.task3-close-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 25px rgba(245, 190, 0, 0.35);
+}
+
+.task3-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.task3-modal {
+  width: min(360px, 90vw);
+  background: #020617;
+  padding: 1.1rem 1.2rem 1rem;
+  border-radius: 0.9rem;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.9);
+}
+
+.task3-title {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.task3-body {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.8rem;
+}

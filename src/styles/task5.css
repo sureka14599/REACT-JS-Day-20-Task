@@ -1,0 +1,37 @@
+.task5 {
+  font-size: 0.8rem;
+}
+
+.task5-text {
+  color: var(--text-muted);
+  margin-bottom: 0.4rem;
+}
+
+.task5-inner {
+  position: fixed;
+  top: 1.1rem;
+  right: 1.1rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #22c55e;
+  color: #022c22;
+  font-size: 0.78rem;
+  font-weight: 600;
+  box-shadow: 0 15px 35px rgba(34, 197, 94, 0.6);
+  z-index: 40;
+}
+
+.task5-log {
+  list-style: none;
+  padding: 0;
+  margin: 0.2rem 0 0;
+  max-height: 80px;
+  overflow: auto;
+}
+
+.task5-log-item {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}

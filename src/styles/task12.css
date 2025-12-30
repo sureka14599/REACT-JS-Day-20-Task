@@ -1,0 +1,26 @@
+.task12 {
+  font-size: 0.8rem;
+}
+
+.task12-box {
+  position: fixed;
+  left: 1rem;
+  top: 45%;
+  padding: 0.35rem 0.5rem;
+  border-radius: 0.8rem;
+  background: #020617;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  z-index: 65;
+}
+
+.task12-input {
+  border: none;
+  background: transparent;
+  color: var(--text-main);
+  font-size: 0.78rem;
+  outline: none;
+}
+
+.task12-info span {
+  color: var(--primary-color);
+}

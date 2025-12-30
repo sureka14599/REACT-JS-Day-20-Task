@@ -1,0 +1,26 @@
+.task10 {
+  font-size: 0.8rem;
+}
+
+.task10-target {
+  padding: 0.3rem 0.7rem;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  background: #020617;
+  color: var(--text-main);
+  cursor: pointer;
+  font-size: 0.78rem;
+}
+
+.task10-tooltip {
+  position: fixed;
+  transform: translateX(-50%) translateY(-100%);
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.45rem;
+  background: #111827;
+  color: var(--text-main);
+  font-size: 0.75rem;
+  border: 1px solid rgba(148, 163, 184, 0.7);
+  white-space: nowrap;
+  z-index: 70;
+}

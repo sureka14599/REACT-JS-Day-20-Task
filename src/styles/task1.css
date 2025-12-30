@@ -1,0 +1,12 @@
+.task1 {
+  border-radius: 0.75rem;
+  padding: 0.6rem 0.7rem;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px dashed rgba(148, 163, 184, 0.6);
+}
+
+.task1-text {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin: 0.2rem 0;
+}

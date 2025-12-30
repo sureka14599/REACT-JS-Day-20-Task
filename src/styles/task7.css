@@ -1,0 +1,47 @@
+.task7 {
+  font-size: 0.8rem;
+}
+
+.task7-open,
+.task7-close {
+  padding: 0.32rem 0.75rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.78rem;
+  background: #6366f1;
+  color: #e5e7eb;
+}
+
+.task7-outer {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 12vh;
+  pointer-events: none;
+  z-index: 60;
+}
+
+.task7-outer-card {
+  pointer-events: auto;
+  background: #020617;
+  border-radius: 0.85rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+}
+
+.task7-text {
+  font-size: 0.8rem;
+  margin-bottom: 0.4rem;
+}
+
+.task7-inner {
+  margin-bottom: 0.4rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 0.6rem;
+  background: #22d3ee;
+  color: #022c22;
+  font-size: 0.77rem;
+}
